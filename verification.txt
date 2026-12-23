@@ -1,0 +1,15 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+mathlib4 fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+SHA256 RSAlgebra.lean DA5320E4ED79757708457E694BB9297178590B3449AB69DE85CFBA8D130FD9B9
+
+Local verification with precompiled dependencies at the revisions in lake-manifest.json.
+lean -DwarningAsError=true -j2 RSAlgebra.lean
+'RS.descend_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RS.critical_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RS.coeff_frobenius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RS.support_divisible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RS.pure_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RS.homogeneous_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RS.hankel_filter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RS.moments_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit code 0
