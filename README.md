@@ -1,6 +1,6 @@
 # Algebraic lemmas for Reed–Solomon observations
 
-Lean 4 companion to *The Arithmetic Cost of Distinguishing Reed–Solomon Words at Random Points* by Yanzhao Wang, Nara Institute of Science and Technology.
+Lean 4 companion to *The Arithmetic Cost of Distinguishing Reed–Solomon Words at Random Points* by Yanzhao Wang.
 
 [RSAlgebra.lean](RSAlgebra.lean) contains eight theorems in the `RS` namespace. They justify three steps of the paper. **The main arithmetic lower bound remains a paper proof.**
 
